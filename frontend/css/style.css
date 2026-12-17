@@ -1,0 +1,390 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8ff;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.main-header {
+    background-color: #073b75;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h1 {
+    font-size: 27px;
+}
+
+.logo span {
+    font-size: 14px;
+    color: #d6e8ff;
+}
+
+/* NAVIGATION */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #8ecaff;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 430px;
+    background: linear-gradient(120deg, #073b75, #1676c5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+.book-btn,
+.whatsapp-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.book-btn {
+    background-color: white;
+    color: #073b75;
+}
+
+.whatsapp-btn {
+    background-color: #25D366;
+    color: white;
+}
+
+.book-btn:hover,
+.whatsapp-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* SECTIONS */
+section:not(.hero) {
+    background-color: white;
+    margin: 25px auto;
+    padding: 35px;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #073b75;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+/* LISTS */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #073b75;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section:not(.hero) {
+        width: 94%;
+        padding: 22px;
+    }
+}
+
+/* VEHICLES SECTION */
+
+.vehicles-section {
+    text-align: center;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.vehicle-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.vehicle-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.vehicle-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+
+.vehicle-image {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.dzire-image {
+    background-image: url("https://media.mahindrafirstchoice.com/live_web_images/usedcarsimg/mfc/4409/624580/cover_image-20250101150319.jpg");
+}
+
+.tata-image {
+    background-image: url("https://www.cmv360.com/_next/image?q=100&url=https%3A%2F%2Fs3.ap-southeast-1.amazonaws.com%2Fdelen%2Fuploads%2F82f9c70c-b6e9-4760-b858-c5a48752dda8-small-New%2520Project.webp&w=3840");
+}
+
+
+.vehicle-info {
+    padding: 22px;
+}
+
+.vehicle-info h3 {
+    color: #073b75;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.vehicle-info p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.vehicle-info h4 {
+    color: #1676c5;
+    margin-bottom: 15px;
+}
+
+.vehicle-info a {
+    display: inline-block;
+    background: #073b75;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.vehicle-info a:hover {
+    background: #1676c5;
+}
+
+/* MOBILE VEHICLE DESIGN */
+
+@media (max-width: 768px) {
+    .vehicle-container {
+        grid-template-columns: 1fr;
+    }
+
+    .vehicle-image {
+        height: 200px;
+    }
+}
+
+/* CONTACT SECTION */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section > p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.contact-details {
+    background: #f0f6ff;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 650px;
+}
+
+.contact-details p {
+    margin: 10px 0;
+    color: #333;
+}
+
+.contact-buttons {
+    margin-top: 25px;
+}
+
+.call-btn,
+.contact-buttons .whatsapp-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: 0.3s;
+}
+
+.call-btn {
+    background-color: #073b75;
+}
+
+.contact-buttons .whatsapp-btn {
+    background-color: #25D366;
+}
+
+.call-btn:hover,
+.contact-buttons .whatsapp-btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+/* CONTACT MOBILE DESIGN */
+
+@media (max-width: 768px) {
+    .contact-details {
+        padding: 15px;
+    }
+
+    .call-btn,
+    .contact-buttons .whatsapp-btn {
+        display: block;
+        margin: 12px auto;
+        max-width: 220px;
+    }
+}
+
+
+/* ONLINE BOOKING FORM */
+
+.booking-section {
+    text-align: center;
+}
+
+.booking-section form {
+    max-width: 650px;
+    margin: 25px auto 0;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #073b75;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd6e5;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.booking-submit {
+    width: 100%;
+    padding: 15px;
+    background: #073b75;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-submit:hover {
+    background: #1676c5;
+}
