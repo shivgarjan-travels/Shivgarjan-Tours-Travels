@@ -24,4 +24,17 @@ Location: Gangakhed, Parbhani, Maharashtra
 - Spring Boot
 - React
 - MySQL
-- Git
+- Git# Database credentials
+backend/src/main/resources/application.properties
+
+# Generated files
+backend/target/
+backend/classpath.txt
+
+# Temporary files
+/git
+/type
+
+# IDE files
+.vscode/
+.idea/

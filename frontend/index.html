@@ -5,7 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shivgarjan Tours & Travels</title>
+    <meta name="description" content="Shivgarjan Tours & Travels - Safe and comfortable Dzire and Tata S travel services in Gangakhed, Parbhani.">
+    <title>Shivgarjan Tours & Travels | Gangakhed</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -15,26 +16,38 @@
     <header class="main-header">
         <div class="logo">
             <h1>Shivgarjan</h1>
-            <span>Tours & Travels</span>
+            <span data-en="Tours & Travels" data-mr="टूर्स अँड ट्रॅव्हल्स">Tours & Travels</span>
         </div>
 
         <nav class="navbar">
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#services">Services</a>
-            <a href="#vehicles">Vehicles</a>
-            <a href="#booking">Book Now</a>
-            <a href="#contact">Contact</a>
+            <a href="#home" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
+            <a href="#about" data-en="About Us" data-mr="आमच्याबद्दल">About Us</a>
+            <a href="#services" data-en="Services" data-mr="सेवा">Services</a>
+            <a href="#vehicles" data-en="Vehicles" data-mr="वाहने">Vehicles</a>
+            <a href="#booking" data-en="Book Now" data-mr="बुकिंग करा">Book Now</a>
+            <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
         </nav>
+
+        <button type="button" id="languageBtn" onclick="toggleLanguage()">मराठी</button>
     </header>
 
-    <!-- HERO SECTION -->
+    <!-- HERO -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <h1>Explore Your Journey With Us</h1>
-            <p>Safe, Comfortable and Affordable Travel Services in Gangakhed.</p>
+            <h1 data-en="Explore Your Journey With Us"
+                data-mr="तुमचा प्रवास आमच्यासोबत आनंददायी करा">
+                Explore Your Journey With Us
+            </h1>
 
-            <a href="#booking" class="book-btn">Book Your Ride</a>
+            <p data-en="Safe, Comfortable and Affordable Travel Services in Gangakhed."
+               data-mr="गंगाखेडमध्ये सुरक्षित, आरामदायी आणि किफायतशीर प्रवास सेवा.">
+                Safe, Comfortable and Affordable Travel Services in Gangakhed.
+            </p>
+
+            <a href="#booking" class="book-btn"
+               data-en="Book Your Ride" data-mr="तुमची गाडी बुक करा">
+                Book Your Ride
+            </a>
 
             <a href="https://wa.me/918855090836"
                target="_blank" rel="noopener noreferrer"
@@ -44,32 +57,35 @@
         </div>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- ABOUT -->
     <section id="about">
-        <h2>About Us</h2>
-        <p>
-            Shivgarjan Tours & Travels provides reliable,
-            safe and comfortable travel services in Gangakhed,
-            Parbhani, Maharashtra.
+        <h2 data-en="About Us" data-mr="आमच्याबद्दल">About Us</h2>
+
+        <p data-en="Shivgarjan Tours & Travels provides reliable, safe and comfortable travel services in Gangakhed, Parbhani, Maharashtra. Your comfort and safety are our priority."
+           data-mr="शिवगर्जन टूर्स अँड ट्रॅव्हल्स गंगाखेड, परभणी येथे विश्वासार्ह, सुरक्षित आणि आरामदायी प्रवास सेवा देते. तुमचा आराम आणि सुरक्षितता हे आमचे प्राधान्य आहे.">
+            Shivgarjan Tours & Travels provides reliable, safe and comfortable travel services in Gangakhed, Parbhani, Maharashtra. Your comfort and safety are our priority.
         </p>
     </section>
 
-    <!-- SERVICES SECTION -->
+    <!-- SERVICES -->
     <section id="services">
-        <h2>Our Services</h2>
+        <h2 data-en="Our Services" data-mr="आमच्या सेवा">Our Services</h2>
+
         <ul>
-            <li>Local Trip</li>
-            <li>Outstation Trip</li>
-            <li>Wedding / Function Booking</li>
-            <li>Railway Station Pickup & Drop</li>
+            <li data-en="Local Trip" data-mr="स्थानिक प्रवास">Local Trip</li>
+            <li data-en="Outstation Trip" data-mr="आऊटस्टेशन प्रवास">Outstation Trip</li>
+            <li data-en="Wedding / Function Booking" data-mr="लग्न / समारंभ बुकिंग">Wedding / Function Booking</li>
+            <li data-en="Railway Station Pickup & Drop" data-mr="रेल्वे स्टेशन पिकअप आणि ड्रॉप">Railway Station Pickup & Drop</li>
         </ul>
     </section>
 
-    <!-- VEHICLES SECTION -->
+    <!-- VEHICLES -->
     <section id="vehicles" class="vehicles-section">
-        <h2>Our Vehicles</h2>
+        <h2 data-en="Our Vehicles" data-mr="आमची वाहने">Our Vehicles</h2>
 
-        <p class="section-description">
+        <p class="section-description"
+           data-en="Choose your vehicle for a safe and comfortable journey."
+           data-mr="सुरक्षित आणि आरामदायी प्रवासासाठी तुमचे वाहन निवडा.">
             Choose your vehicle for a safe and comfortable journey.
         </p>
 
@@ -80,14 +96,15 @@
 
                 <div class="vehicle-info">
                     <h3>Maruti Suzuki Dzire</h3>
-                    <p>Comfortable sedan for family trips and outstation travel.</p>
-                    <h4>Call for Price</h4>
+                    <p data-en="Comfortable sedan for family trips and outstation travel."
+                       data-mr="कौटुंबिक आणि आऊटस्टेशन प्रवासासाठी आरामदायी कार.">
+                        Comfortable sedan for family trips and outstation travel.
+                    </p>
+
+                    <h4 data-en="Call for Price" data-mr="किंमतीसाठी संपर्क करा">Call for Price</h4>
 
                     <a href="tel:8855090836">Call Now</a>
-                    <a href="https://wa.me/918855090836"
-                       target="_blank" rel="noopener noreferrer">
-                        WhatsApp
-                    </a>
+                    <a href="https://wa.me/918855090836" target="_blank" rel="noopener noreferrer">WhatsApp</a>
                 </div>
             </div>
 
@@ -96,98 +113,113 @@
 
                 <div class="vehicle-info">
                     <h3>Tata Chhota Hathi</h3>
-                    <p>Convenient vehicle for your travel requirements.</p>
-                    <h4>Call for Price</h4>
+                    <p data-en="Convenient vehicle for your travel requirements."
+                       data-mr="तुमच्या प्रवासाच्या गरजांसाठी सोयीस्कर वाहन.">
+                        Convenient vehicle for your travel requirements.
+                    </p>
+
+                    <h4 data-en="Call for Price" data-mr="किंमतीसाठी संपर्क करा">Call for Price</h4>
 
                     <a href="tel:8855090836">Call Now</a>
-                    <a href="https://wa.me/918855090836"
-                       target="_blank" rel="noopener noreferrer">
-                        WhatsApp
-                    </a>
+                    <a href="https://wa.me/918855090836" target="_blank" rel="noopener noreferrer">WhatsApp</a>
                 </div>
             </div>
 
         </div>
     </section>
 
-    <!-- ONLINE BOOKING SECTION -->
+    <!-- BOOKING -->
     <section id="booking" class="booking-section">
 
-        <h2>Book Your Ride</h2>
+        <h2 data-en="Book Your Ride" data-mr="तुमची बुकिंग करा">Book Your Ride</h2>
 
-        <p class="section-description">
+        <p class="section-description"
+           data-en="Fill in your details and send your booking request."
+           data-mr="तुमची माहिती भरा आणि बुकिंग विनंती पाठवा.">
             Fill in your details and send your booking request.
         </p>
 
         <form id="bookingForm">
 
             <div class="form-group">
-                <label for="customerName">Full Name</label>
+                <label for="customerName" data-en="Full Name" data-mr="पूर्ण नाव">Full Name</label>
                 <input type="text" id="customerName"
-                       placeholder="Enter your full name"
-                       minlength="2" required>
+                    placeholder="Enter your full name"
+                    data-en-placeholder="Enter your full name"
+                    data-mr-placeholder="तुमचे पूर्ण नाव लिहा"
+                    minlength="2" required>
             </div>
 
             <div class="form-group">
-                <label for="customerPhone">Mobile Number</label>
+                <label for="customerPhone" data-en="Mobile Number" data-mr="मोबाईल नंबर">Mobile Number</label>
                 <input type="tel" id="customerPhone"
-                       placeholder="Enter 10 digit mobile number"
-                       pattern="[6-9][0-9]{9}"
-                       maxlength="10"
-                       minlength="10"
-                       inputmode="numeric"
-                       title="Enter a valid 10 digit Indian mobile number"
-                       required>
+                    placeholder="Enter 10 digit mobile number"
+                    data-en-placeholder="Enter 10 digit mobile number"
+                    data-mr-placeholder="10 अंकी मोबाईल नंबर लिहा"
+                    pattern="[6-9][0-9]{9}"
+                    maxlength="10" minlength="10"
+                    inputmode="numeric" required>
             </div>
 
             <div class="form-group">
-                <label for="vehicle">Select Vehicle</label>
+                <label for="vehicle" data-en="Select Vehicle" data-mr="वाहन निवडा">Select Vehicle</label>
                 <select id="vehicle" required>
-                    <option value="">Select Vehicle</option>
+                    <option value="" data-en="Select Vehicle" data-mr="वाहन निवडा">Select Vehicle</option>
                     <option value="Maruti Suzuki Dzire">Maruti Suzuki Dzire</option>
                     <option value="Tata Chhota Hathi">Tata Chhota Hathi</option>
                 </select>
             </div>
 
             <div class="form-group">
-                <label for="pickup">Pickup Location</label>
+                <label for="pickup" data-en="Pickup Location" data-mr="पिकअप ठिकाण">Pickup Location</label>
                 <input type="text" id="pickup"
-                       placeholder="Enter pickup location" required>
+                    placeholder="Enter pickup location"
+                    data-en-placeholder="Enter pickup location"
+                    data-mr-placeholder="पिकअप ठिकाण लिहा" required>
             </div>
 
             <div class="form-group">
-                <label for="destination">Destination</label>
+                <label for="destination" data-en="Destination" data-mr="जाण्याचे ठिकाण">Destination</label>
                 <input type="text" id="destination"
-                       placeholder="Enter destination" required>
+                    placeholder="Enter destination"
+                    data-en-placeholder="Enter destination"
+                    data-mr-placeholder="जाण्याचे ठिकाण लिहा" required>
             </div>
 
             <div class="form-group">
-                <label for="travelDate">Travel Date</label>
+                <label for="travelDate" data-en="Travel Date" data-mr="प्रवासाची तारीख">Travel Date</label>
                 <input type="date" id="travelDate" required>
             </div>
 
             <div class="form-group">
-                <label for="message">Additional Message</label>
+                <label for="message" data-en="Additional Message" data-mr="अतिरिक्त माहिती">Additional Message</label>
                 <textarea id="message"
-                          placeholder="Any special requirements"></textarea>
+                    placeholder="Any special requirements"
+                    data-en-placeholder="Any special requirements"
+                    data-mr-placeholder="काही विशेष माहिती असल्यास लिहा"></textarea>
             </div>
 
-            <button type="submit" class="booking-submit">
-                Send Booking Request on WhatsApp
+            <button type="submit" class="booking-submit"
+                data-en="Send Booking Request"
+                data-mr="बुकिंग विनंती पाठवा">
+                Send Booking Request
             </button>
 
         </form>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT -->
     <section id="contact" class="contact-section">
-        <h2>Contact Us</h2>
+        <h2 data-en="Contact Us" data-mr="आमच्याशी संपर्क साधा">Contact Us</h2>
 
-        <p>Book your comfortable journey with Shivgarjan Tours & Travels.</p>
+        <p data-en="Book your comfortable journey with Shivgarjan Tours & Travels."
+           data-mr="शिवगर्जन टूर्स अँड ट्रॅव्हल्ससोबत तुमचा आरामदायी प्रवास बुक करा.">
+            Book your comfortable journey with Shivgarjan Tours & Travels.
+        </p>
 
         <div class="contact-details">
             <p><strong>Phone:</strong> 8855090836</p>
-            <p><strong>Location:</strong> Om Nagar, Parali Road, Gangakhed, Parbhani, Maharashtra.</p>
+            <p><strong>Address:</strong> Om Nagar, Parali Road, Gangakhed, District Parbhani, Maharashtra.</p>
         </div>
 
         <div class="contact-buttons">
@@ -195,9 +227,7 @@
 
             <a href="https://wa.me/918855090836"
                target="_blank" rel="noopener noreferrer"
-               class="whatsapp-btn">
-                WhatsApp Now
-            </a>
+               class="whatsapp-btn">WhatsApp Now</a>
         </div>
     </section>
 
@@ -206,7 +236,36 @@
         <p>© 2026 Shivgarjan Tours & Travels. All Rights Reserved.</p>
     </footer>
 
-    <!-- JAVASCRIPT -->
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/918855090836"
+       class="floating-whatsapp"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">WhatsApp</a>
+
+    <!-- LANGUAGE SWITCH -->
+    <script>
+        let currentLanguage = "en";
+
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === "en" ? "mr" : "en";
+
+            document.querySelectorAll("[data-en][data-mr]").forEach(element => {
+                element.textContent = element.getAttribute("data-" + currentLanguage);
+            });
+
+            document.querySelectorAll("[data-en-placeholder][data-mr-placeholder]").forEach(element => {
+                element.placeholder = element.getAttribute("data-" + currentLanguage + "-placeholder");
+            });
+
+            document.getElementById("languageBtn").textContent =
+                currentLanguage === "en" ? "मराठी" : "English";
+
+            document.documentElement.lang = currentLanguage;
+        }
+    </script>
+
+    <!-- EXISTING BOOKING JAVASCRIPT -->
     <script src="js/booking.js"></script>
 
 </body>

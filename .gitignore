@@ -1,0 +1,8 @@
+backend/src/main/resources/application.properties
+backend/classpath.txt
+backend/target/
+*.log
+/git
+/type
+.vscode/
+.idea/

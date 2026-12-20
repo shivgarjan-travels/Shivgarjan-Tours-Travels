@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Shivgarjan Tours & Travels</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            Shivgarjan Tours & Travels
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html">Main Website</a>
+            <button type="button" onclick="logoutAdmin()">Logout</button>
+        </nav>
+    </header>
+
+    <section class="admin-section">
+
+        <h1>Admin Dashboard</h1>
+        <p>Manage Customer Bookings</p>
+
+        <div class="admin-summary">
+
+            <div class="admin-card">
+                <h3>Total Bookings</h3>
+                <h2 id="totalBookings">0</h2>
+            </div>
+
+            <div class="admin-card">
+                <h3>Pending</h3>
+                <h2 id="pendingBookings">0</h2>
+            </div>
+
+            <div class="admin-card">
+                <h3>Confirmed</h3>
+                <h2 id="confirmedBookings">0</h2>
+            </div>
+
+            <div class="admin-card">
+                <h3>Rejected</h3>
+                <h2 id="rejectedBookings">0</h2>
+            </div>
+
+        </div>
+
+        <h2 class="booking-heading">Customer Booking Details</h2>
+
+        <div class="table-container">
+            <table class="booking-table">
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Customer Name</th>
+                        <th>Mobile</th>
+                        <th>Vehicle</th>
+                        <th>Pickup</th>
+                        <th>Destination</th>
+                        <th>Travel Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookingTableBody">
+                    <tr>
+                        <td colspan="9">Loading Bookings...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+    <script>
+        // Secure Admin Logout
+        async function logoutAdmin() {
+
+            try {
+                const response = await fetch(
+                    "http://localhost:8081/api/admin/logout",
+                    {
+                        method: "POST",
+                        credentials: "include"
+                    }
+                );
+
+                if (response.ok) {
+                    sessionStorage.removeItem("adminLoggedIn");
+
+                    alert("Logout Successful!");
+
+                    window.location.href = "admin-login.html";
+
+                } else {
+                    alert("Logout failed. Please try again.");
+                }
+
+            } catch (error) {
+                console.error("Logout Error:", error);
+                alert("Backend connection failed!");
+            }
+        }
+    </script>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

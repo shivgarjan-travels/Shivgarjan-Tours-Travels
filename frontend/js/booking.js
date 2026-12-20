@@ -5,6 +5,7 @@ const travelDate = document.getElementById("travelDate");
 
 // Set minimum travel date to today
 const today = new Date();
+
 const localDate = new Date(
     today.getTime() - today.getTimezoneOffset() * 60000
 ).toISOString().split("T")[0];
@@ -12,7 +13,7 @@ const localDate = new Date(
 travelDate.min = localDate;
 
 // Handle Booking Form Submission
-bookingForm.addEventListener("submit", function(event) {
+bookingForm.addEventListener("submit", async function(event) {
 
     event.preventDefault();
 
@@ -39,7 +40,18 @@ bookingForm.addEventListener("submit", function(event) {
         return;
     }
 
-    // Prepare WhatsApp Booking Message
+    // Prepare Booking Data for Backend
+    const bookingData = {
+        customerName: name,
+        customerPhone: phone,
+        vehicle: vehicle,
+        pickup: pickup,
+        destination: destination,
+        travelDate: date,
+        message: message
+    };
+
+    // Prepare WhatsApp Message
     const bookingMessage =
         "New Booking Request - Shivgarjan Tours & Travels\n\n" +
         "Name: " + name + "\n" +
@@ -50,11 +62,57 @@ bookingForm.addEventListener("submit", function(event) {
         "Travel Date: " + date + "\n" +
         "Message: " + (message || "No additional message");
 
-    // Open WhatsApp
     const whatsappURL =
         "https://wa.me/918855090836?text=" +
         encodeURIComponent(bookingMessage);
 
-    window.open(whatsappURL, "_blank");
+    // Open blank tab to avoid popup blocking
+    const whatsappWindow = window.open("", "_blank");
+
+    try {
+
+        // Send Booking Data to Spring Boot Backend
+        const response = await fetch(
+            "http://localhost:8081/api/bookings",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(bookingData)
+            }
+        );
+
+        if (!response.ok) {
+            throw new Error("Booking could not be saved.");
+        }
+
+        // Booking Saved Successfully
+        alert("Booking saved successfully!");
+
+        // Open WhatsApp
+        if (whatsappWindow) {
+            whatsappWindow.location.href = whatsappURL;
+        } else {
+            window.location.href = whatsappURL;
+        }
+
+        // Reset Form
+        bookingForm.reset();
+
+        // Reset minimum date
+        travelDate.min = localDate;
+
+    } catch (error) {
+
+        if (whatsappWindow) {
+            whatsappWindow.close();
+        }
+
+        console.error("Booking Error:", error);
+
+        alert("Booking failed! Please check your backend connection and try again.");
+
+    }
 
 });
