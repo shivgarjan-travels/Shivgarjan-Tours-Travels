@@ -23,7 +23,8 @@ import java.util.Map;
 @CrossOrigin(
     origins = {
         "http://127.0.0.1:5500",
-        "http://localhost:5500"
+        "http://localhost:5500",
+        "https://shivgarjan-tours-travels.onrender.com"
     },
     allowCredentials = "true"
 )
@@ -34,18 +35,15 @@ public class AdminController {
     private final SecurityContextRepository securityContextRepository =
             new HttpSessionSecurityContextRepository();
 
-    public AdminController(
-            AuthenticationManager authenticationManager) {
+    public AdminController(AuthenticationManager authenticationManager) {
         this.authenticationManager = authenticationManager;
     }
 
-    // Check Admin Authentication
     @GetMapping("/test")
     public String testAdminApi() {
         return "Admin API Working Successfully!";
     }
 
-    // Admin Login
     @PostMapping("/login")
     public ResponseEntity<?> loginAdmin(
             @RequestBody Map<String, String> loginData,
@@ -74,6 +72,8 @@ public class AdminController {
             context.setAuthentication(authentication);
             SecurityContextHolder.setContext(context);
 
+            request.getSession(true);
+
             securityContextRepository.saveContext(
                     context, request, response
             );
@@ -88,7 +88,6 @@ public class AdminController {
         }
     }
 
-    // Admin Logout
     @PostMapping("/logout")
     public ResponseEntity<?> logoutAdmin(
             HttpServletRequest request,
