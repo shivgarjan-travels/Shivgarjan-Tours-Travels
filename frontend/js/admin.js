@@ -1,6 +1,6 @@
 
-const API_URL = "http://localhost:8081/api/bookings";
-const ADMIN_API_URL = "http://localhost:8081/api/admin";
+const API_URL = "https://shivgarjan-backend-api.onrender.com/api/bookings";
+const ADMIN_API_URL = "https://shivgarjan-backend-api.onrender.com/api/admin";
 
 // Check Admin Authentication using Server Session
 async function checkAdminLogin() {

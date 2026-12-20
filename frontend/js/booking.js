@@ -71,9 +71,9 @@ bookingForm.addEventListener("submit", async function(event) {
 
     try {
 
-        // Send Booking Data to Spring Boot Backend
+        // Send Booking Data to Live Render Backend
         const response = await fetch(
-            "http://localhost:8081/api/bookings",
+            "https://shivgarjan-backend-api.onrender.com/api/bookings",
             {
                 method: "POST",
                 headers: {
